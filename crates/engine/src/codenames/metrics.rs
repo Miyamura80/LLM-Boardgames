@@ -153,7 +153,7 @@ impl SeatMetrics {
 }
 
 fn ratio(num: f64, den: f64) -> Option<f64> {
-    (den > 0.0).then(|| num / den)
+    (den > 0.0).then_some(num / den)
 }
 
 /// Recover a finished game's key card by regenerating its board from the seed
